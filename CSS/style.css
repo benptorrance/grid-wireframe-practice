@@ -1,0 +1,14 @@
+body{
+    display:grid;
+}
+header{
+    background-color: purple;
+}
+aside.first{
+    padding: 1rem;
+    background-color: rgb(5, 59, 158);
+}
+aside.second{
+    padding: 1rem;
+    background-color: skyblue;
+}
